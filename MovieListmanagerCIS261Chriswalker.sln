@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "MovieListmanagerCIS261Chriswalker", "MovieListmanagerCIS261Chriswalker.pyproj", "{6A1B642B-2F23-431E-9527-ECD5ED69B7F6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6A1B642B-2F23-431E-9527-ECD5ED69B7F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A1B642B-2F23-431E-9527-ECD5ED69B7F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4F5A0515-A7F0-4249-A736-451F8A27B626}
+	EndGlobalSection
+EndGlobal
